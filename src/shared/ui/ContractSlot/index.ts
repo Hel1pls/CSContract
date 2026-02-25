@@ -1,0 +1,1 @@
+export { ContractSlot } from './ContractSlot'

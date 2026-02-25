@@ -1,0 +1,87 @@
+.emptySlot {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 16px;
+	border-radius: var(--radius-md);
+	background: var(--bg-slot);
+	border: 2px dashed var(--border-medium);
+	transition: all var(--transition-normal);
+	cursor: pointer;
+	aspect-ratio: auto;
+	min-height: 160px;
+
+	&:hover {
+		border-color: var(--accent-primary);
+		background: var(--bg-slot-hover);
+		box-shadow: 0 0 16px rgba(245, 158, 11, 0.08);
+
+		.addIcon {
+			color: var(--accent-primary);
+			transform: scale(1.1);
+		}
+
+		.label {
+			color: var(--text-primary);
+		}
+	}
+}
+
+.addIcon {
+	font-size: 1.8rem;
+	color: var(--text-muted);
+	transition: all var(--transition-normal);
+	line-height: 1;
+}
+
+.label {
+	font-size: 0.75rem;
+	font-weight: 500;
+	color: var(--text-muted);
+	transition: color var(--transition-fast);
+}
+
+.slotNumber {
+	position: absolute;
+	top: 6px;
+	left: 8px;
+	font-size: 0.6rem;
+	font-weight: 700;
+	color: var(--text-muted);
+	opacity: 0.5;
+}
+
+/* Filled slot wrapper */
+.filledSlot {
+	position: relative;
+
+	.removeBtn {
+		position: absolute;
+		top: 4px;
+		right: 4px;
+		width: 22px;
+		height: 22px;
+		border-radius: 50%;
+		background: rgba(239, 68, 68, 0.8);
+		color: white;
+		font-size: 0.7rem;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		opacity: 0;
+		transition: opacity var(--transition-fast);
+		z-index: 2;
+		backdrop-filter: blur(4px);
+
+		&:hover {
+			background: rgba(239, 68, 68, 1);
+		}
+	}
+
+	&:hover .removeBtn {
+		opacity: 1;
+	}
+}

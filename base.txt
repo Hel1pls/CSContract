@@ -1,0 +1,11 @@
+npm run dev      # Запуск разработки (http://localhost:3000)
+npm run build    # Сборка для продакшена
+npm run start    # Запуск продакшена
+npm run lint  
+
+
+Инициализация git на github 
+
+git init
+git add .
+git commit -m "first commit"

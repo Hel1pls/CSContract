@@ -1,0 +1,126 @@
+.outcomeCard {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	border-radius: var(--radius-sm);
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	transition: all var(--transition-fast);
+
+	&:hover {
+		border-color: var(--border-medium);
+		background: var(--bg-card-hover);
+	}
+}
+
+.skinIcon {
+	width: 40px;
+	height: 30px;
+	border-radius: 4px;
+	background: rgba(0, 0, 0, 0.2);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	border-left: 2px solid;
+	overflow: hidden;
+}
+
+.skinImg {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.fallbackIcon {
+	font-size: 0.8rem;
+}
+
+.skinInfo {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+}
+
+.nameLine {
+	display: flex;
+	align-items: baseline;
+	gap: 4px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.weaponName {
+	font-size: 0.55rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	color: var(--text-muted);
+	flex-shrink: 0;
+}
+
+.skinName {
+	font-size: 0.7rem;
+	font-weight: 700;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.collection {
+	font-size: 0.5rem;
+	color: var(--text-muted);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin-top: 1px;
+}
+
+.chanceCol {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 2px;
+	flex-shrink: 0;
+	min-width: 48px;
+}
+
+.chanceValue {
+	font-size: 0.8rem;
+	font-weight: 800;
+	line-height: 1;
+}
+
+.chanceBar {
+	width: 48px;
+	height: 3px;
+	border-radius: 2px;
+	background: rgba(255, 255, 255, 0.06);
+	overflow: hidden;
+}
+
+.chanceBarFill {
+	height: 100%;
+	border-radius: 2px;
+	transition: width var(--transition-slow);
+}
+
+.priceCol {
+	flex-shrink: 0;
+	text-align: right;
+	min-width: 52px;
+}
+
+.priceValue {
+	font-size: 0.7rem;
+	font-weight: 700;
+	color: var(--accent-primary);
+}
+
+.priceNA {
+	font-size: 0.7rem;
+	color: var(--text-muted);
+	opacity: 0.4;
+}
